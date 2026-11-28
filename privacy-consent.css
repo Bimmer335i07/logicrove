@@ -1,0 +1,34 @@
+
+#logicrove-consent-banner {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 1rem 1rem;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid #d3c9b3;
+  border-radius: 0.35rem;
+  background: #f6f1e6;
+  color: #141414;
+  box-shadow: 0 8px 30px rgba(15, 35, 64, 0.2);
+  font: 15px/1.5 Inter, Arial, sans-serif;
+}
+#logicrove-consent-banner p { margin: 0 0 0.85rem; }
+#logicrove-consent-banner a { color: #0f2340; text-decoration: underline; }
+#logicrove-consent-banner .consent-actions { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+#logicrove-consent-banner button {
+  min-height: 42px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #0f2340;
+  border-radius: 0.2rem;
+  background: #0f2340;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+#logicrove-consent-banner button[data-consent="reject"] { background: transparent; color: #0f2340; }
+#logicrove-consent-banner button:focus-visible,
+#logicrove-consent-banner a:focus-visible,
+.privacy-footer-link a:focus-visible { outline: 3px solid #a67c3a; outline-offset: 3px; }
+.privacy-footer-link { margin-top: 0.8rem; font-size: 0.9rem; }
+.privacy-footer-link a { text-decoration: underline; }
